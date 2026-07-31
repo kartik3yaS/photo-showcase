@@ -32,7 +32,7 @@ export function TerminalLoader({ onComplete }: TerminalLoaderProps) {
   const [charIndex, setCharIndex] = useState(0);
   const [isDone, setIsDone] = useState(false);
   const [visible, setVisible] = useState(true);
-  const timeoutRef = useRef<ReturnType<typeof setTimeout>>();
+  const timeoutRef = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
 
   useEffect(() => {
     if (commandIndex >= COMMANDS.length) {

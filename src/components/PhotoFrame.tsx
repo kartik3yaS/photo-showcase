@@ -1,4 +1,3 @@
-import { useRef } from 'react';
 import { motion, useSpring, useTransform } from 'framer-motion';
 import { useMousePosition, useDeviceOrientation } from '../hooks/useTilt';
 import type { DominantColors } from '../utils/colorExtractor';
